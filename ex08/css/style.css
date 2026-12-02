@@ -1,0 +1,110 @@
+{
+  box-sizing: border-box;
+}
+html{
+  scroll-behavior: smooth;
+}
+body{
+margin: 0;
+    padding: 6px 10px;
+    background-color: #1668C1;
+    border: 1px solid #0F5AA8;
+    color: #FFFFFF;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.than-muc {
+    padding: 6px 12px 8px;
+}
+
+.bai-viet {
+    display: grid;
+    grid-template-columns: 1fr 140px;
+    gap: 14px;
+    align-items: start;
+    padding: 8px 0;
+    border-bottom: 1px solid #E8F0F9;
+}
+
+.bai-viet h3 {
+    margin: 0 0 3px;
+    color: #1668C1;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.bai-viet p {
+    margin: 0;
+    color: #333333;
+    font-size: 12px;
+}
+
+.bai-viet img {
+    display: block;
+    width: 140px;
+    height: 100px;
+    object-fit: cover;
+}
+
+.ve-dau {
+    display: block;
+    margin-top: 8px;
+    color: #1668C1;
+    font-size: 12px;
+    text-align: right;
+    text-decoration: none;
+}
+
+.ve-dau:hover {
+    text-decoration: underline;
+}
+
+.neo {
+    scroll-margin-top: 12px;
+}
+
+@media (max-width: 760px) {
+    body {
+        padding: 12px 8px;
+    }
+
+    .bo-cuc {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-doc {
+        border-right: 0;
+        border-bottom: 1px solid #DCE8F5;
+    }
+
+    .menu-doc ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px 18px;
+    }
+
+    .menu-doc li {
+        margin-bottom: 0;
+    }
+
+    .dau-trang {
+        padding: 14px 16px 10px;
+    }
+
+    .noi-dung {
+        padding: 10px 10px 14px;
+    }
+}
+
+@media (max-width: 460px) {
+    .bai-viet {
+        grid-template-columns: 1fr;
+    }
+
+    .bai-viet img {
+        width: 100%;
+        max-width: 280px;
+        height: auto;
+    }
+}
