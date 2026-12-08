@@ -1,0 +1,77 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #e8f0fb;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  color: #333;
+}
+
+.the-cv {
+  width: 860px;
+  max-width: 100%;
+  border-radius: 12px;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(13, 63, 122, 0.2);
+}
+
+.cot-trai {
+  background: linear-gradient(180deg, #1565C0, #0d3f7a);
+  color: #FFFFFF;
+  text-align: center;
+  padding: 36px 20px;
+}
+
+.avatar {
+  width: 110px;
+  height: 110px;
+  margin: 0 auto 16px;
+  background: #FFFFFF;
+  color: #1565C0;
+  font-size: 40px;
+  font-weight: 700;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cot-trai h1 { font-size: 20px; }
+.chuc-danh { font-size: 13px; font-style: italic; opacity: 0.85; margin: 4px 0 24px; }
+
+.lien-he { list-style: none; text-align: left; font-size: 13px; }
+.lien-he li { margin-bottom: 10px; }
+
+.cot-phai { padding: 32px 36px; background: #fff; }
+
+.cot-phai h3 {
+  color: #1565C0;
+  font-size: 16px;
+  border-bottom: 2px solid #e3ebf5;
+  padding-bottom: 6px;
+  margin: 20px 0 10px;
+}
+.cot-phai h3:first-child { margin-top: 0; }
+.cot-phai p { font-size: 14px; line-height: 1.6; }
+
+.ky-nang { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+.ky-nang li {
+  background: #e3ebf5;
+  color: #1565C0;
+  font-size: 13px;
+  padding: 4px 14px;
+  border-radius: 999px;
+}
+
+.lien-ket a { color: #1565C0; }
+
+@media (max-width: 640px) {
+  .the-cv { grid-template-columns: 1fr; }
+}
