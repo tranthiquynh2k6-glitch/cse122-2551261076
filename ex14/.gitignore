@@ -1,0 +1,9 @@
+# Tệp rác hệ điều hành & trình soạn thảo
+.DS_Store
+Thumbs.db
+*.log
+
+# Thư mục build / phụ thuộc nếu có
+node_modules/
+dist/
+build/
