@@ -1,0 +1,47 @@
+body {
+  background: #ffffff;
+  margin: 0;
+  padding: 16px;
+}
+
+.khung-trang {
+  max-width: 920px;
+  margin: 0 auto;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.vung-noi-dung {
+  background: #f1f3f5;
+  padding: 18px 20px 22px;
+}
+
+.hero-box {
+  padding: 16px 20px;
+  margin-bottom: 16px;
+}
+
+.hero-box h1 {
+  font-size: 28px;
+}
+
+.card {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.card-img-top {
+  height: 155px;
+  object-fit: cover;
+  background: #dee2e6;
+}
+
+.card-body {
+  padding: 12px 14px 14px;
+}
+
+.card-text {
+  line-height: 1.4;
+}
