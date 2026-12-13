@@ -22,3 +22,5 @@ Kho lưu trữ bài thực hành môn học **CSE122 — Phát triển Web**.
 
 ### Bài 15
 ![Giao diện Bài 15](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex15/images/demo-ex15.png)
+### Bài 16
+![Giao diện Bài 16](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex16/images/demo-ex16.png)
