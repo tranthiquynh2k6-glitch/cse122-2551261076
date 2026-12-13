@@ -1,4 +1,4 @@
-# Bài tập môn CSE122 — MSV: <2551261076>
+# Bài tập môn CSE122 — MSV: 2551261076
 
 Kho lưu trữ bài thực hành môn học **CSE122**.
 
