@@ -11,4 +11,4 @@ Kho lưu trữ bài thực hành môn học **CSE122**.
 
 ## Minh họa giao diện
 
-![Giao diện Bài 14](ex14/images/demo-ex14.jpg)
+![Giao diện Bài 14](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex14/images/demo-ex14.jpg)
