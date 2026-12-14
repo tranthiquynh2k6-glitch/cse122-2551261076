@@ -28,6 +28,7 @@ Kho lưu trữ bài thực hành môn học **CSE122 — Phát triển Web**.
 - **Tệp chính:** `ex17/index.html`, `ex17/css/style.css`, `ex17/js/script.js`
 - **Tài nguyên hình ảnh:** Không sử dụng ảnh ngoài
 - **Nội dung chính:** Kiểm tra dữ liệu biểu mẫu đăng ký tài khoản ở phía trình duyệt cho 4 trường (*Họ và tên*, *Email*, *Mật khẩu*, *Xác nhận mật khẩu*), phản hồi trực tiếp khi gõ (`input`) và khi bấm **Đăng ký** với trạng thái viền/thông báo hợp lệ và báo lỗi rõ ràng.
+- 
 
 ## Minh họa giao diện
 
@@ -40,3 +41,12 @@ Kho lưu trữ bài thực hành môn học **CSE122 — Phát triển Web**.
 ![Giao diện Bài 16](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex16/images/demo-ex16.png)
 ### Bài 17
 ![Giao diện Bài 17](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex17/images/demo-ex17.png)
+
+## Cài đặt và sử dụng
+
+### Cài đặt
+
+1. Tải repository về máy:
+
+```bash
+git clone https://github.com/tranthiquynh2k6-glitch/cse122-2551261076.git
