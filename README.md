@@ -15,6 +15,20 @@ Kho lưu trữ bài thực hành môn học **CSE122 — Phát triển Web**.
 - **Tệp chính:** `ex15/index.html`, `ex15/css/style.css`, `ex15/js/script.js`
 - **Nội dung chính:** Giao diện máy tính bỏ túi màn hình 2 dòng (`.phep-tinh` và `.ket-qua`), bàn phím lưới 4 cột với nút `0` chiếm 2 cột (`grid-column: span 2`), hỗ trợ bấm chuột/phím và tính biểu thức toán học an toàn.
 
+- ### Bài 16: Ứng dụng Danh sách công việc (To-Do List)
+
+- **Thư mục bài làm:** `ex16/`
+- **Tệp chính:** `ex16/index.html`, `ex16/css/style.css`, `ex16/js/script.js`
+- **Tài nguyên hình ảnh:** Không sử dụng ảnh ngoài
+- **Nội dung chính:** Quản lý danh sách công việc với các chức năng thêm công việc mới, đánh dấu hoàn thành, xoá công việc và cập nhật thống kê trạng thái công việc.
+
+### Bài 17: Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation)
+
+- **Thư mục bài làm:** `ex17/`
+- **Tệp chính:** `ex17/index.html`, `ex17/css/style.css`, `ex17/js/script.js`
+- **Tài nguyên hình ảnh:** Không sử dụng ảnh ngoài
+- **Nội dung chính:** Kiểm tra dữ liệu biểu mẫu đăng ký tài khoản ở phía trình duyệt cho 4 trường (*Họ và tên*, *Email*, *Mật khẩu*, *Xác nhận mật khẩu*), phản hồi trực tiếp khi gõ (`input`) và khi bấm **Đăng ký** với trạng thái viền/thông báo hợp lệ và báo lỗi rõ ràng.
+
 ## Minh họa giao diện
 
 ### Bài 14
