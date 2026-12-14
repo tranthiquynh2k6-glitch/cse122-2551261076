@@ -34,6 +34,12 @@ Kho lưu trữ bài thực hành môn học **CSE122 — Phát triển Web**.
 - **Tệp chính:** `ex18/index.html`, `ex18/css/style.css`
 - **Tài nguyên hình ảnh:** `ex18/images/`
 - **Nội dung chính:** Trình bày bài viết “Bông điên điển – Món ngon mùa nước nổi” với bố cục lưới 2 cột (`2fr 1fr`), chữ cái đầu rơi (`::first-letter`) màu cam ở đoạn đầu tiên, ảnh bo góc cột phải và hộp phụ `<aside>` “Hương vị miền Nam” chia danh sách 7 đặc sản thành 2 cột.
+ ### Bài 19: Trang địa danh “Mũi Né – Huyền bí và quyến rũ”
+
+- **Thư mục bài làm:** `ex19/`
+- **Tệp chính:** `ex19/index.html`, `ex19/css/style.css`
+- **Tài nguyên hình ảnh:** `ex19/images/`
+- **Nội dung chính:** Thiết kế trang giới thiệu địa danh Mũi Né theo bố cục lưới 2 cột (`300px 1fr`), cột trái hiển thị ảnh bo góc có bóng đổ (`box-shadow`), cột phải gồm tiêu đề chữ vàng đồng có hiệu ứng bóng đổ (`text-shadow`) và khung nội dung viền nét đứt màu cam (`2px dashed #E07B00`) làm nổi bật các từ khóa địa danh.
 
 ## Minh họa giao diện
 
@@ -47,6 +53,8 @@ Kho lưu trữ bài thực hành môn học **CSE122 — Phát triển Web**.
 ![Giao diện Bài 17](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex17/images/demo-ex17.png)
 ### Bài 18
 ![Giao diện Bài 18](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex18/images/demo-ex18.png)
+### Bài 19
+![Giao diện Bài 19](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex19/images/demo-ex19.png)
 
 ## Cài đặt và sử dụng
 
