@@ -28,19 +28,25 @@ Kho lưu trữ bài thực hành môn học **CSE122 — Phát triển Web**.
 - **Tệp chính:** `ex17/index.html`, `ex17/css/style.css`, `ex17/js/script.js`
 - **Tài nguyên hình ảnh:** Không sử dụng ảnh ngoài
 - **Nội dung chính:** Kiểm tra dữ liệu biểu mẫu đăng ký tài khoản ở phía trình duyệt cho 4 trường (*Họ và tên*, *Email*, *Mật khẩu*, *Xác nhận mật khẩu*), phản hồi trực tiếp khi gõ (`input`) và khi bấm **Đăng ký** với trạng thái viền/thông báo hợp lệ và báo lỗi rõ ràng.
-- 
+ ### Bài 18: Bài viết “Bông điên điển” & Danh sách ẩm thực 2 cột
+
+- **Thư mục bài làm:** `ex18/`
+- **Tệp chính:** `ex18/index.html`, `ex18/css/style.css`
+- **Tài nguyên hình ảnh:** `ex18/images/`
+- **Nội dung chính:** Trình bày bài viết “Bông điên điển – Món ngon mùa nước nổi” với bố cục lưới 2 cột (`2fr 1fr`), chữ cái đầu rơi (`::first-letter`) màu cam ở đoạn đầu tiên, ảnh bo góc cột phải và hộp phụ `<aside>` “Hương vị miền Nam” chia danh sách 7 đặc sản thành 2 cột.
 
 ## Minh họa giao diện
 
 ### Bài 14
 ![Giao diện Bài 14](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex14/images/demo-ex14.jpg)
-
 ### Bài 15
 ![Giao diện Bài 15](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex15/images/demo-ex15.png)
 ### Bài 16
 ![Giao diện Bài 16](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex16/images/demo-ex16.png)
 ### Bài 17
 ![Giao diện Bài 17](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex17/images/demo-ex17.png)
+### Bài 18
+![Giao diện Bài 18](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex18/images/demo-ex18.png)
 
 ## Cài đặt và sử dụng
 
