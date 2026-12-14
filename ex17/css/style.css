@@ -1,0 +1,159 @@
+:root {
+  --nen-trang: #fff7ed;
+  --nen-the: #ffffff;
+  --vien-the: #fed7aa;
+  --chu-chinh: #1f2937;
+  --chu-phu: #6b7280;
+  --chu-nhan: #111827;
+  --mau-nut: #c2410c;
+  --vien-mac-dinh: #d1d5db;
+  --mau-loi: #dc2626;
+  --nen-loi: #fef2f2;
+  --mau-hop-le: #16a34a;
+  --trang: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--nen-trang);
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--chu-chinh);
+  padding: 36px 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.trang-bieu-mau {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.the-dk {
+  width: 560px;
+  max-width: 100%;
+  background-color: var(--nen-the);
+  border: 1px solid var(--vien-the);
+  border-radius: 12px;
+  padding: 28px 32px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+}
+
+.dau-bieu-mau {
+  margin-bottom: 22px;
+}
+
+.dau-bieu-mau h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--mau-nut);
+  margin-bottom: 6px;
+}
+
+.dau-bieu-mau p {
+  font-size: 14px;
+  color: var(--chu-phu);
+}
+
+.nhom-truong {
+  margin-bottom: 18px;
+}
+
+.nhom-truong label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--chu-nhan);
+  margin-bottom: 7px;
+}
+
+.nhom-truong input {
+  width: 100%;
+  padding: 11px 14px;
+  font-size: 15px;
+  color: var(--chu-nhan);
+  background-color: var(--trang);
+  border: 1.5px solid var(--vien-mac-dinh);
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.nhom-truong input:focus {
+  border-color: var(--mau-nut);
+}
+
+input.loi {
+  border: 2px solid var(--mau-loi);
+  background-color: var(--nen-loi);
+}
+
+input.ok {
+  border: 2px solid var(--mau-hop-le);
+  background-color: var(--trang);
+}
+
+.tb {
+  margin-top: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  min-height: 18px;
+}
+
+.tb.loi {
+  color: var(--mau-loi);
+}
+
+.tb.ok {
+  color: var(--mau-hop-le);
+}
+
+.nut-dang-ky {
+  width: 100%;
+  padding: 12px 16px;
+  margin-top: 6px;
+  background-color: var(--mau-nut);
+  color: var(--trang);
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: filter 0.15s ease;
+}
+
+.nut-dang-ky:hover {
+  filter: brightness(0.95);
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 20px 12px;
+  }
+
+  .the-dk {
+    padding: 18px 14px;
+    border-radius: 10px;
+  }
+
+  .dau-bieu-mau h1 {
+    font-size: 20px;
+  }
+
+  .nhom-truong input {
+    padding: 10px 12px;
+    font-size: 14px;
+  }
+
+  .nut-dang-ky {
+    padding: 11px 14px;
+    font-size: 15px;
+  }
+}
