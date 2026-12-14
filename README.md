@@ -15,7 +15,7 @@ Kho lưu trữ bài thực hành môn học **CSE122 — Phát triển Web**.
 - **Tệp chính:** `ex15/index.html`, `ex15/css/style.css`, `ex15/js/script.js`
 - **Nội dung chính:** Giao diện máy tính bỏ túi màn hình 2 dòng (`.phep-tinh` và `.ket-qua`), bàn phím lưới 4 cột với nút `0` chiếm 2 cột (`grid-column: span 2`), hỗ trợ bấm chuột/phím và tính biểu thức toán học an toàn.
 
-- ### Bài 16: Ứng dụng Danh sách công việc (To-Do List)
+ ### Bài 16: Ứng dụng Danh sách công việc (To-Do List)
 
 - **Thư mục bài làm:** `ex16/`
 - **Tệp chính:** `ex16/index.html`, `ex16/css/style.css`, `ex16/js/script.js`
