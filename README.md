@@ -46,6 +46,12 @@ Kho lưu trữ bài thực hành môn học **CSE122 — Phát triển Web**.
 - **Tệp chính:** `ex20/index.html`, `ex20/css/style.css`, `ex20/js/script.js`
 - **Tài nguyên hình ảnh:** `ex20/images/`
 - **Nội dung chính:** Nâng cấp hiệu ứng ảnh với CSS3 Filter, Transform và SVG Filter (`#song`) trên khung nền tối `#1c2226` bo góc `12px`, chữ nghiêng ánh kim chuyển sắc *Special For You* và thanh điều khiển 13 nút hiệu ứng (`Gray` mặc định sáng xanh `#0d6efd`), chuyển đổi mượt mà.
+ ### Bài 21: Bố cục cổng thông tin 4 vùng với CSS Grid Areas
+
+- **Thư mục bài làm:** `ex21/`
+- **Tệp chính:** `ex21/index.html`, `ex21/css/style.css`
+- **Tài nguyên hình ảnh:** `ex21/images/`
+- **Nội dung chính:** Xây dựng bố cục cổng thông tin 4 vùng bằng `grid-template-areas` (`"banner banner banner"` và `"menu main qc"`) gồm banner đỏ `#C62828` kèm ảnh nền/logo, menu dọc 200px chuyển sắc đỏ, vùng nội dung chính và khu vực quảng cáo, có `@media` gộp về 1 cột trên màn hình nhỏ.
 
 ## Minh họa giao diện
 
@@ -63,6 +69,8 @@ Kho lưu trữ bài thực hành môn học **CSE122 — Phát triển Web**.
 ![Giao diện Bài 19](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex19/images/demo-ex19.png)
 ### Bài 20
 ![Giao diện Bài 20](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex20/images/demo-ex20.png)
+### Bài 21
+![Giao diện Bài 21](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex21/images/demo-ex21.png)
 
 ## Cài đặt và sử dụng
 
