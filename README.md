@@ -58,6 +58,12 @@ Kho lưu trữ bài thực hành môn học **CSE122 — Phát triển Web**.
 - **Tệp chính:** `ex22/index.html`, `ex22/css/style.css`, `ex22/js/script.js`
 - **Tài nguyên hình ảnh:** Không sử dụng ảnh ngoài
 - **Nội dung chính:** Khai báo biến màu CSS trong `:root` (chế độ Sáng: `--nen`, `--chu`, `--the`, `--vien`, `--nhan`) và ghi đè trong `body.toi` (chế độ Tối), kết hợp nút gạt `64px × 32px` điều khiển bằng JavaScript và hiệu ứng `transition` chuyển màu mượt.
+ ### Bài 23: Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom
+
+- **Thư mục bài làm:** `ex23/`
+- **Tệp chính:** `ex23/index.html`, `ex23/css/style.css`
+- **Tài nguyên hình ảnh:** `ex23/images/` (`1-vinh-ha-long.jpg`, `2-son-doong.jpg`, `3-thac-ban-gioc.jpg`, `4-fansipan.jpg`, `5-mekong.jpg`, `6-phong-nha.jpg`)
+- **Nội dung chính:** Dựng lưới 6 ảnh 3 cột bằng CSS Grid, bo góc `12px`, cắt tràn khung bằng `overflow: hidden`, hiệu ứng phóng to ảnh mượt khi rê chuột (`transform: scale(1.12)`) và lớp phủ chuyển sắc ở đáy ô ảnh hiển thị tên địa danh.
 
 ## Minh họa giao diện
 
@@ -79,6 +85,8 @@ Kho lưu trữ bài thực hành môn học **CSE122 — Phát triển Web**.
 ![Giao diện Bài 21](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex21/images/demo-ex21.png)
 ### Bài 22
 ![Giao diện Bài 22](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex22/images/demo-ex22.png)
+### Bài 23
+![Giao diện Bài 23](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex23/images/demo-ex23.png)
 
 ## Cài đặt và sử dụng
 
@@ -88,3 +96,6 @@ Kho lưu trữ bài thực hành môn học **CSE122 — Phát triển Web**.
 
 ```bash
 git clone https://github.com/tranthiquynh2k6-glitch/cse122-2551261076.git
+### Sử dụng
+
+- **Bài 23:** Mở `ex23/index.html` trên trình duyệt và rê chuột vào từng ô ảnh để kiểm tra hiệu ứng phóng to `1.12x`, lớp phủ gradient tên địa danh cũng như bố cục đáp ứng trên màn hình nhỏ.
