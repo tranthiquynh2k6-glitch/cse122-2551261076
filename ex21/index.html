@@ -12,7 +12,7 @@
     <header class="vung-banner">
       <img
         class="logo-banner"
-        src="images/logott.gif"
+        src="images/LogoTT.gif"
         alt="Logo Trung tâm Tin học"
         width="44"
         height="44"
@@ -32,37 +32,44 @@
     </aside>
 
     <main id="html" class="vung-main">
-      <h2 class="tieu-de-chinh">Bài tập HTML cơ bản</h2>
-      <div class="thanh-chu-de">
-        Đảo chuỗi • Phân tích chuỗi • Tìm và thay thế
-      </div>
+      <section aria-labelledby="tieu-de-bai">
+        <h2 id="tieu-de-bai" class="tieu-de-chinh">Bài tập HTML cơ bản</h2>
 
-      <article class="hop-noi-dung">
-        <p class="mo-ta-bai">Thiết kế trang web có nội dung như sau:</p>
-        <div class="khung-trinh-bay">
-          <p class="dong-trung-tam">Trung Tâm Tin học – ĐH KHTN</p>
-          <p class="dong-chao">Chào mừng các bạn đến với ngôn ngữ HTML</p>
-        </div>
-      </article>
+        <nav class="menu-con-wrapper" aria-label="Bài tập chuỗi">
+          <ul class="menu-con">
+            <li><a href="#dao-chuoi">Đảo chuỗi</a></li>
+            <li><a href="#phan-tich-chuoi">Phân tích chuỗi</a></li>
+            <li><a href="#tim-va-thay-the">Tìm và thay thế</a></li>
+          </ul>
+        </nav>
+
+        <article class="hop-noi-dung">
+          <p class="mo-ta-bai">Thiết kế trang web có nội dung như sau:</p>
+          <div class="khung-trinh-bay">
+            <p class="dong-trung-tam">Trung Tâm Tin học – ĐH KHTN</p>
+            <p class="dong-chao">Chào mừng các bạn đến với ngôn ngữ HTML</p>
+          </div>
+        </article>
+      </section>
     </main>
 
     <aside class="vung-qc" aria-label="Quảng cáo">
-      <a class="khung-qc" href="#qc1">
+      <div class="khung-qc">
         <img
-          src="images/qcao01.gif"
+          src="images/Qcao01.gif"
           alt="Quảng cáo 1"
-          width="160"
-          height="90"
+          width="140"
+          height="80"
         />
-      </a>
-      <a class="khung-qc" href="#qc2">
+      </div>
+      <div class="khung-qc">
         <img
-          src="images/qcao02.gif"
+          src="images/Qcao02.gif"
           alt="Quảng cáo 2"
-          width="160"
-          height="90"
+          width="140"
+          height="80"
         />
-      </a>
+      </div>
     </aside>
   </div>
 </body>
