@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Phòng thí nghiệm hiệu ứng ảnh với CSS3 Filter, Transform và SVG Filter" />
+  <title>Phòng thí nghiệm hiệu ứng ảnh – Bài 20</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <svg class="svg-filters" aria-hidden="true" width="0" height="0">
+    <defs>
+      <filter id="song" x="0%" y="0%" width="100%" height="100%">
+        <feTurbulence
+          type="fractalNoise"
+          baseFrequency="0.015 0.04"
+          numOctaves="2"
+          seed="3"
+          result="noise"
+        />
+        <feDisplacementMap
+          in="SourceGraphic"
+          in2="noise"
+          scale="12"
+          xChannelSelector="R"
+          yChannelSelector="G"
+        />
+      </filter>
+    </defs>
+  </svg>
+
+  <main class="phong-thi-nghiem">
+    <section class="khung-anh" aria-label="Khung trưng bày ảnh hiệu ứng">
+      <div class="anh-wrapper">
+        <img
+          id="anh-mau"
+          class="anh-hieu-ung hieu-ung-gray"
+          src="images/hoahong.gif"
+          alt="Hoa hồng"
+          width="320"
+          height="220"
+        />
+      </div>
+      <p class="chu-nghe-thuat">Special For You</p>
+    </section>
+
+    <nav class="thanh-nut" aria-label="Bảng điều khiển 13 hiệu ứng ảnh">
+      <button type="button" class="nut-hieu-ung active" data-effect="gray">Gray</button>
+      <button type="button" class="nut-hieu-ung" data-effect="xray">Xray</button>
+      <button type="button" class="nut-hieu-ung" data-effect="invert">Invert</button>
+      <button type="button" class="nut-hieu-ung" data-effect="fliph">FlipH</button>
+      <button type="button" class="nut-hieu-ung" data-effect="flipv">FlipV</button>
+      <button type="button" class="nut-hieu-ung" data-effect="glow">Glow</button>
+      <button type="button" class="nut-hieu-ung" data-effect="shadow">Shadow</button>
+      <button type="button" class="nut-hieu-ung" data-effect="bold-shadow">Bold Shadow</button>
+      <button type="button" class="nut-hieu-ung" data-effect="dropshadow">DropShadow</button>
+      <button type="button" class="nut-hieu-ung" data-effect="blur">Blur</button>
+      <button type="button" class="nut-hieu-ung" data-effect="wave">Wave</button>
+      <button type="button" class="nut-hieu-ung" data-effect="mask">Mask</button>
+      <button type="button" class="nut-hieu-ung" data-effect="alpha">Alpha</button>
+    </nav>
+  </main>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
