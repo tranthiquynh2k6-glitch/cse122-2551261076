@@ -52,6 +52,12 @@ Kho lưu trữ bài thực hành môn học **CSE122 — Phát triển Web**.
 - **Tệp chính:** `ex21/index.html`, `ex21/css/style.css`
 - **Tài nguyên hình ảnh:** `ex21/images/`
 - **Nội dung chính:** Xây dựng bố cục cổng thông tin 4 vùng bằng `grid-template-areas` (`"banner banner banner"` và `"menu main qc"`) gồm banner đỏ `#C62828` kèm ảnh nền/logo, menu dọc 200px chuyển sắc đỏ, vùng nội dung chính và khu vực quảng cáo, có `@media` gộp về 1 cột trên màn hình nhỏ.
+ ### Bài 22: Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS
+
+- **Thư mục bài làm:** `ex22/`
+- **Tệp chính:** `ex22/index.html`, `ex22/css/style.css`, `ex22/js/script.js`
+- **Tài nguyên hình ảnh:** Không sử dụng ảnh ngoài
+- **Nội dung chính:** Khai báo biến màu CSS trong `:root` (chế độ Sáng: `--nen`, `--chu`, `--the`, `--vien`, `--nhan`) và ghi đè trong `body.toi` (chế độ Tối), kết hợp nút gạt `64px × 32px` điều khiển bằng JavaScript và hiệu ứng `transition` chuyển màu mượt.
 
 ## Minh họa giao diện
 
@@ -71,6 +77,8 @@ Kho lưu trữ bài thực hành môn học **CSE122 — Phát triển Web**.
 ![Giao diện Bài 20](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex20/images/demo-ex20.png)
 ### Bài 21
 ![Giao diện Bài 21](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex21/images/demo-ex21.png)
+### Bài 22
+![Giao diện Bài 22](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex22/images/demo-ex22.png)
 
 ## Cài đặt và sử dụng
 
