@@ -27,7 +27,7 @@ body {
   max-width: 1120px;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: 200px 1fr 180px;
+  grid-template-columns: 200px 1fr 160px;
   grid-template-areas:
     "banner banner banner"
     "menu main qc";
@@ -41,7 +41,7 @@ body {
   grid-area: banner;
   background-color: var(--do-chinh);
   background-image: linear-gradient(rgba(198, 40, 40, 0.72), rgba(198, 40, 40, 0.72)),
-    url("../images/nen-banner.jpg");
+    url("../images/Nen_banner.jpg");
   background-size: cover;
   background-position: center;
   color: var(--chu-trang);
@@ -94,7 +94,7 @@ body {
 }
 
 .danh-sach-menu a:focus-visible,
-.khung-qc:focus-visible {
+.menu-con a:focus-visible {
   outline: 2px solid #ffd54f;
   outline-offset: -2px;
 }
@@ -113,13 +113,30 @@ body {
   margin-bottom: 12px;
 }
 
-.thanh-chu-de {
+.menu-con-wrapper {
   background-color: var(--nen-chu-de);
-  color: var(--chu-chinh);
-  font-size: 13px;
-  padding: 7px 12px;
+  padding: 7px 14px;
   border-radius: 3px;
   margin-bottom: 18px;
+}
+
+.menu-con {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
+}
+
+.menu-con a {
+  color: var(--chu-chinh);
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.menu-con a:hover,
+.menu-con a:focus-visible {
+  text-decoration: underline;
 }
 
 .hop-noi-dung {
@@ -148,10 +165,10 @@ body {
   margin-bottom: 4px;
 }
 
-/* 4. Vùng quảng cáo bên phải */
+/* 4. Vùng quảng cáo bên phải (160px) */
 .vung-qc {
   grid-area: qc;
-  padding: 16px 12px;
+  padding: 16px 10px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -172,7 +189,6 @@ body {
   margin: 0 auto;
 }
 
-/* Gộp về 1 cột trên thiết bị di động */
 @media (max-width: 768px) {
   .cong-thong-tin {
     grid-template-columns: 1fr;
