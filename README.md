@@ -95,7 +95,8 @@ Kho lưu trữ bài thực hành môn học **CSE122 — Phát triển Web**.
 1. Tải repository về máy:
 
 ```bash
-git clone https://github.com/tranthiquynh2k6-glitch/cse122-2551261076.git
+git clone [https://github.com/tranthiquynh2k6-glitch/cse122-2551261076.git](https://github.com/tranthiquynh2k6-glitch/cse122-2551261076.git)
+```
 
 ### Sử dụng
 
