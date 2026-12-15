@@ -40,6 +40,12 @@ Kho lưu trữ bài thực hành môn học **CSE122 — Phát triển Web**.
 - **Tệp chính:** `ex19/index.html`, `ex19/css/style.css`
 - **Tài nguyên hình ảnh:** `ex19/images/`
 - **Nội dung chính:** Thiết kế trang giới thiệu địa danh Mũi Né theo bố cục lưới 2 cột (`300px 1fr`), cột trái hiển thị ảnh bo góc có bóng đổ (`box-shadow`), cột phải gồm tiêu đề chữ vàng đồng có hiệu ứng bóng đổ (`text-shadow`) và khung nội dung viền nét đứt màu cam (`2px dashed #E07B00`) làm nổi bật các từ khóa địa danh.
+ ### Bài 20: Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter
+
+- **Thư mục bài làm:** `ex20/`
+- **Tệp chính:** `ex20/index.html`, `ex20/css/style.css`, `ex20/js/script.js`
+- **Tài nguyên hình ảnh:** `ex20/images/`
+- **Nội dung chính:** Nâng cấp hiệu ứng ảnh với CSS3 Filter, Transform và SVG Filter (`#song`) trên khung nền tối `#1c2226` bo góc `12px`, chữ nghiêng ánh kim chuyển sắc *Special For You* và thanh điều khiển 13 nút hiệu ứng (`Gray` mặc định sáng xanh `#0d6efd`), chuyển đổi mượt mà.
 
 ## Minh họa giao diện
 
@@ -55,6 +61,8 @@ Kho lưu trữ bài thực hành môn học **CSE122 — Phát triển Web**.
 ![Giao diện Bài 18](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex18/images/demo-ex18.png)
 ### Bài 19
 ![Giao diện Bài 19](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex19/images/demo-ex19.png)
+### Bài 20
+![Giao diện Bài 20](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex20/images/demo-ex20.png)
 
 ## Cài đặt và sử dụng
 
