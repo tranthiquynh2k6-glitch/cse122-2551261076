@@ -1,0 +1,194 @@
+:root {
+  --do-chinh: #c62828;
+  --do-dam: #8e0000;
+  --nen-trang: #ffffff;
+  --nen-nhe: #f8f9fa;
+  --nen-chu-de: #f7dc88;
+  --vien-nhe: #e2e6ea;
+  --chu-chinh: #212529;
+  --chu-trang: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--nen-trang);
+  color: var(--chu-chinh);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  padding: 16px;
+}
+
+.cong-thong-tin {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 200px 1fr 180px;
+  grid-template-areas:
+    "banner banner banner"
+    "menu main qc";
+  gap: 0;
+  border: 1px solid var(--vien-nhe);
+  background-color: var(--nen-trang);
+}
+
+/* 1. Vùng Banner */
+.vung-banner {
+  grid-area: banner;
+  background-color: var(--do-chinh);
+  background-image: linear-gradient(rgba(198, 40, 40, 0.72), rgba(198, 40, 40, 0.72)),
+    url("../images/nen-banner.jpg");
+  background-size: cover;
+  background-position: center;
+  color: var(--chu-trang);
+  padding: 12px 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-banner {
+  display: block;
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.tieu-de-banner {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* 2. Vùng Menu dọc bên trái */
+.vung-menu {
+  grid-area: menu;
+  width: 200px;
+  background: linear-gradient(180deg, var(--do-chinh) 0%, var(--do-dam) 100%);
+  min-height: 420px;
+}
+
+.danh-sach-menu {
+  list-style: none;
+}
+
+.danh-sach-menu li {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.danh-sach-menu a {
+  display: block;
+  padding: 10px 14px;
+  color: var(--chu-trang);
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.danh-sach-menu a:hover,
+.danh-sach-menu a:focus-visible {
+  background-color: rgba(255, 255, 255, 0.14);
+}
+
+.danh-sach-menu a:focus-visible,
+.khung-qc:focus-visible {
+  outline: 2px solid #ffd54f;
+  outline-offset: -2px;
+}
+
+/* 3. Vùng nội dung chính */
+.vung-main {
+  grid-area: main;
+  padding: 20px 24px;
+  background-color: var(--nen-trang);
+}
+
+.tieu-de-chinh {
+  color: var(--do-chinh);
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.thanh-chu-de {
+  background-color: var(--nen-chu-de);
+  color: var(--chu-chinh);
+  font-size: 13px;
+  padding: 7px 12px;
+  border-radius: 3px;
+  margin-bottom: 18px;
+}
+
+.hop-noi-dung {
+  border: 1px solid var(--vien-nhe);
+  border-radius: 4px;
+  padding: 14px 16px;
+  background-color: var(--nen-nhe);
+}
+
+.mo-ta-bai {
+  font-size: 13.5px;
+  margin-bottom: 10px;
+}
+
+.khung-trinh-bay {
+  background-color: var(--nen-trang);
+  border: 1px solid var(--vien-nhe);
+  border-radius: 3px;
+  padding: 14px;
+  text-align: center;
+  font-size: 13.5px;
+}
+
+.dong-trung-tam {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+/* 4. Vùng quảng cáo bên phải */
+.vung-qc {
+  grid-area: qc;
+  padding: 16px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  background-color: var(--nen-trang);
+}
+
+.khung-qc {
+  display: block;
+  width: 100%;
+  text-align: center;
+}
+
+.khung-qc img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+/* Gộp về 1 cột trên thiết bị di động */
+@media (max-width: 768px) {
+  .cong-thong-tin {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "banner"
+      "menu"
+      "main"
+      "qc";
+  }
+
+  .vung-menu {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .vung-main {
+    padding: 16px;
+  }
+}
