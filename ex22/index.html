@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Chuyển đổi giao diện Sáng / Tối với CSS Variables và JavaScript" />
+  <title>Chuyển đổi giao diện Sáng / Tối – Bài 22</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="khung-ung-dung">
+    <header class="thanh-dau">
+      <h1 class="tieu-de-trang">Chế độ Tối / Sáng</h1>
+
+      <button
+        type="button"
+        id="nut-chuyen-che-do"
+        class="cong-gat"
+        role="switch"
+        aria-checked="false"
+        aria-label="Chuyển đổi chế độ Sáng hoặc Tối"
+      >
+        <span class="cham-gat" aria-hidden="true"></span>
+      </button>
+    </header>
+
+    <main class="danh-sach-the">
+      <article class="the-tinh-nang">
+        <h2 class="tieu-de-the">Biến CSS (CSS Variables)</h2>
+        <p class="mo-ta-the">
+          Toàn bộ màu sắc được khai báo trong <code>:root</code> và ghi đè bằng class <code>.toi</code>.
+        </p>
+      </article>
+
+      <article class="the-tinh-nang">
+        <h2 class="tieu-de-the">Chuyển đổi bằng JavaScript</h2>
+        <p class="mo-ta-the">
+          Nút gạt thêm/bỏ class <code>.toi</code> trên <code>&lt;body&gt;</code> — mọi thành phần tự đổi màu.
+        </p>
+      </article>
+
+      <article class="the-tinh-nang">
+        <h2 class="tieu-de-the">Chuyển màu mượt</h2>
+        <p class="mo-ta-the">
+          Dùng <code>transition</code> để màu nền và chữ chuyển dần, không bị giật.
+        </p>
+      </article>
+    </main>
+
+    <p id="trang-thai-che-do" class="dong-trang-thai" aria-live="polite">
+      Đây là giao diện ở chế độ SÁNG (đang bật).
+    </p>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
