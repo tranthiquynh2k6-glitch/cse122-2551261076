@@ -96,6 +96,8 @@ Kho lưu trữ bài thực hành môn học **CSE122 — Phát triển Web**.
 
 ```bash
 git clone https://github.com/tranthiquynh2k6-glitch/cse122-2551261076.git
+
 ### Sử dụng
 
-- **Bài 23:** Mở `ex23/index.html` trên trình duyệt và rê chuột vào từng ô ảnh để kiểm tra hiệu ứng phóng to `1.12x`, lớp phủ gradient tên địa danh cũng như bố cục đáp ứng trên màn hình nhỏ.
+- **Bài 22:** Mở `ex22/index.html` trên trình duyệt, bấm nút gạt `64px × 32px` ở góc trên bên phải để chuyển đổi mượt giữa chế độ Sáng và chế độ Tối, đồng thời kiểm tra dòng trạng thái hiển thị.
+- **Bài 23:** Mở `ex23/index.html` trên trình duyệt (hoặc chạy qua Live Server) và rê chuột vào từng ô ảnh để kiểm tra hiệu ứng phóng to `1.12x`, lớp phủ gradient tên địa danh cũng như bố cục đáp ứng trên màn hình nhỏ.
