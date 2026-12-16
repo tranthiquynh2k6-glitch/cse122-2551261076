@@ -64,6 +64,12 @@ Kho lưu trữ bài thực hành môn học **CSE122 — Phát triển Web**.
 - **Tệp chính:** `ex23/index.html`, `ex23/css/style.css`
 - **Tài nguyên hình ảnh:** `ex23/images/` (`1-vinh-ha-long.jpg`, `2-son-doong.jpg`, `3-thac-ban-gioc.jpg`, `4-fansipan.jpg`, `5-mekong.jpg`, `6-phong-nha.jpg`)
 - **Nội dung chính:** Dựng lưới 6 ảnh 3 cột bằng CSS Grid, bo góc `12px`, cắt tràn khung bằng `overflow: hidden`, hiệu ứng phóng to ảnh mượt khi rê chuột (`transform: scale(1.12)`) và lớp phủ chuyển sắc ở đáy ô ảnh hiển thị tên địa danh.
+ ### Bài 24: Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table)
+
+- **Thư mục bài làm:** `ex24/`
+- **Tệp chính:** `ex24/index.html`, `ex24/css/style.css`
+- **Tài nguyên hình ảnh:** Không sử dụng ảnh ngoài
+- **Nội dung chính:** Dựng bảng giá 3 gói (`Starter`, `Pro`, `Team`) bằng CSS Grid `repeat(3, 1fr)` và CSS thuần (không nạp Bootstrap), làm nổi bật gói `Pro` ở giữa với viền `2px solid #4f46e5`, nâng `transform: translateY(-10px)` cùng bóng đổ `rgba(79, 70, 229, 0.22)`, căn thẳng hàng nút hành động ở đáy bằng Flexbox dọc và chuyển về 1 cột ở màn hình `≤ 768px`.
 
 ## Minh họa giao diện
 
@@ -87,6 +93,8 @@ Kho lưu trữ bài thực hành môn học **CSE122 — Phát triển Web**.
 ![Giao diện Bài 22](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex22/images/demo-ex22.png)
 ### Bài 23
 ![Giao diện Bài 23](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex23/images/demo-ex23.png)
+### Bài 24
+![Giao diện Bài 24](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex24/images/demo-ex24.png)
 
 ## Cài đặt và sử dụng
 
@@ -102,3 +110,4 @@ git clone [https://github.com/tranthiquynh2k6-glitch/cse122-2551261076.git](http
 
 - **Bài 22:** Mở `ex22/index.html` trên trình duyệt, bấm nút gạt `64px × 32px` ở góc trên bên phải để chuyển đổi mượt giữa chế độ Sáng và chế độ Tối, đồng thời kiểm tra dòng trạng thái hiển thị.
 - **Bài 23:** Mở `ex23/index.html` trên trình duyệt (hoặc chạy qua Live Server) và rê chuột vào từng ô ảnh để kiểm tra hiệu ứng phóng to `1.12x`, lớp phủ gradient tên địa danh cũng như bố cục đáp ứng trên màn hình nhỏ.
+- **Bài 24:** Mở `ex24/index.html` trên trình duyệt để kiểm tra bố cục 3 gói giá, độ nổi bật của gói `Pro` ở giữa, độ thẳng hàng của các nút ở đáy thẻ và thử thu nhỏ cửa sổ xuống dưới `768px` để xem chế độ 1 cột.
