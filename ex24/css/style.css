@@ -1,0 +1,188 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f8fafc;
+  color: #1e293b;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  padding: 36px 16px;
+}
+
+.khung-bang-gia {
+  max-width: 960px;
+  margin: 0 auto;
+  background-color: #eef2f7;
+  border-radius: 14px;
+  padding: 32px 28px 36px;
+}
+
+.phan-dau-gia {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.tieu-de-gia {
+  font-size: 24px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 6px;
+}
+
+.mo-ta-gia {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.luoi-goi-gia {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  align-items: stretch;
+}
+
+.goi-gia {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 22px 20px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.phan-than-goi {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+}
+
+.nhan-goi {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #4f46e5;
+  background-color: #eef2ff;
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.nhan-noi-bat {
+  background-color: #e0e7ff;
+  color: #4338ca;
+}
+
+.ten-goi {
+  font-size: 18px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 6px;
+}
+
+.gia-goi {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 3px;
+  margin-bottom: 18px;
+}
+
+.so-tien {
+  font-size: 32px;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1.1;
+}
+
+.don-vi-gia {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.danh-sach-quyen-loi {
+  list-style: none;
+  flex: 1;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.danh-sach-quyen-loi li {
+  font-size: 13px;
+  color: #475569;
+}
+
+.goi-noi-bat {
+  border: 2px solid #4f46e5;
+  transform: translateY(-10px);
+  box-shadow: 0 14px 28px rgba(79, 70, 229, 0.22);
+}
+
+.nut-hanh-dong {
+  display: block;
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background-color: #f1f5f9;
+  color: #1e293b;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  text-align: center;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nut-hanh-dong:hover,
+.nut-hanh-dong:focus-visible {
+  background-color: #e2e8f0;
+}
+
+.nut-noi-bat {
+  background-color: #4f46e5;
+  color: #ffffff;
+}
+
+.nut-noi-bat:hover,
+.nut-noi-bat:focus-visible {
+  background-color: #4338ca;
+  color: #ffffff;
+}
+
+.nut-hanh-dong:focus-visible {
+  outline: 2px solid #4f46e5;
+  outline-offset: 2px;
+}
+
+@media (max-width: 768px) {
+  .luoi-goi-gia {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .goi-noi-bat {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .goi-gia,
+  .nut-hanh-dong {
+    transition: none;
+  }
+
+  .goi-noi-bat {
+    transform: none;
+  }
+}
