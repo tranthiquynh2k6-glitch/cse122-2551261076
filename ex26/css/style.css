@@ -1,0 +1,66 @@
+:root {
+  --club-card-max-width: 720px;
+  --field-gap: 0.5rem;
+  --control-radius: 6px;
+  --accent-color: #2563eb;
+  --focus-ring: rgba(37, 99, 235, 0.2);
+}
+
+.club-card {
+  max-width: var(--club-card-max-width);
+}
+
+.form-field {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: var(--field-gap);
+}
+
+.form-field > .form-label,
+.form-field > .form-control,
+.form-field > textarea {
+  grid-column: 1 / -1;
+}
+
+.form-field > .form-control,
+.form-field > textarea {
+  border-radius: var(--control-radius);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-field > .form-control:focus,
+.form-field > textarea:focus {
+  border-color: var(--accent-color);
+  box-shadow: 0 0 0 3px var(--focus-ring);
+}
+
+.form-field > .radio,
+.form-field > .check {
+  grid-column: 1;
+  margin: 0;
+  accent-color: var(--accent-color);
+  cursor: pointer;
+}
+
+.form-field > .radio + label,
+.form-field > .check + label {
+  grid-column: 2;
+  margin: 0;
+  cursor: pointer;
+}
+
+#ketQua {
+  border-radius: var(--control-radius);
+  font-weight: 500;
+}
+
+@media (max-width: 575.98px) {
+  .club-card .card-body {
+    padding: 1.25rem;
+  }
+
+  .club-card .text-end {
+    text-align: left !important;
+  }
+}
