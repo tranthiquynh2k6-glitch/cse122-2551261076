@@ -70,7 +70,40 @@ Kho lưu trữ bài thực hành môn học **CSE122 — Phát triển Web**.
 - **Tệp chính:** `ex24/index.html`, `ex24/css/style.css`
 - **Tài nguyên hình ảnh:** Không sử dụng ảnh ngoài
 - **Nội dung chính:** Dựng bảng giá 3 gói (`Starter`, `Pro`, `Team`) bằng CSS Grid `repeat(3, 1fr)` và CSS thuần (không nạp Bootstrap), làm nổi bật gói `Pro` ở giữa với viền `2px solid #4f46e5`, nâng `transform: translateY(-10px)` cùng bóng đổ `rgba(79, 70, 229, 0.22)`, căn thẳng hàng nút hành động ở đáy bằng Flexbox dọc và chuyển về 1 cột ở màn hình `≤ 768px`.
+ ## Bài 25 – Giao diện Responsive với Bootstrap 6
 
+### Cấu trúc thư mục
+* `ex25/index.html`
+* `ex25/css/style.css`
+* `ex25/js/main.js`
+
+### Công nghệ & kỹ thuật chính
+* Sử dụng **Bootstrap `6.0.0-alpha.2`** qua CDN (nạp CSS trước `css/style.css`; nạp bundle JS dạng `type="module"` trước `js/main.js`).
+* Bố cục lưới responsive, thanh điều hướng và hộp thoại `<dialog class="drawer drawer-end">`.
+* Khai báo biến trong `:root`, thêm media query và xử lý tương tác trong `js/main.js`.
+
+### Hướng dẫn chạy & kiểm tra
+1. Mở thư mục dự án trong trình soạn thảo mã nguồn (như VS Code).
+2. Chạy `ex25/index.html` bằng **Live Server** để trình duyệt hỗ trợ đầy đủ `<script type="module">`.
+3. Kiểm tra giao diện trên nhiều kích thước màn hình và thử mở/đóng menu drawer cũng như các nút tương tác.
+
+## Bài 26 – Form đăng ký CLB Lập trình Web với Bootstrap 6
+
+### Cấu trúc thư mục
+* `ex26/index.html`
+* `ex26/css/style.css`
+* `ex26/js/script.js`
+* `assets/ex26-demo.png` (ảnh minh họa đặt tách biệt khỏi `ex26/`)
+
+### Công nghệ & kỹ thuật chính
+* Sử dụng **Bootstrap `6.0.0-alpha.2`** qua CDN (nạp CSS trước `css/style.css`; nạp bundle JS dạng `type="module"` trước `js/script.js`).
+* Biểu mẫu đăng ký CLB trong card với lưới 6 hàng (`row g-5`, `md:col-6`, `d-flex flex-wrap gap-7`), các lớp đặc tả theo đề và không dùng ảnh ngoài trong `ex26/`.
+* Kiểm tra dữ liệu bằng `data-bs-validate` và `checkValidity()`, hiển thị kết quả vào `#ketQua` khi hợp lệ, và ẩn lại `#ketQua` khi bấm **Nhập lại**.
+
+### Hướng dẫn chạy & kiểm tra
+1. Mở thư mục dự án trong trình soạn thảo mã nguồn (như VS Code).
+2. Chạy `ex26/index.html` bằng **Live Server** để trình duyệt hỗ trợ đầy đủ `<script type="module">`.
+3. Thử gửi biểu mẫu (cả khi thiếu trường bắt buộc và khi nhập đầy đủ), sau đó bấm **Nhập lại** để kiểm tra form reset và `#ketQua` ẩn đi.
 ## Minh họa giao diện
 
 ### Bài 14
@@ -95,6 +128,8 @@ Kho lưu trữ bài thực hành môn học **CSE122 — Phát triển Web**.
 ![Giao diện Bài 23](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex23/images/demo-ex23.png)
 ### Bài 24
 ![Giao diện Bài 24](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex24/images/demo-ex24.png)
+![Giao diện Bài 26 – Form đăng ký CLB Lập trình Web](assets/ex26-demo.png)
+
 
 ## Cài đặt và sử dụng
 
@@ -111,3 +146,5 @@ git clone [https://github.com/tranthiquynh2k6-glitch/cse122-2551261076.git](http
 - **Bài 22:** Mở `ex22/index.html` trên trình duyệt, bấm nút gạt `64px × 32px` ở góc trên bên phải để chuyển đổi mượt giữa chế độ Sáng và chế độ Tối, đồng thời kiểm tra dòng trạng thái hiển thị.
 - **Bài 23:** Mở `ex23/index.html` trên trình duyệt (hoặc chạy qua Live Server) và rê chuột vào từng ô ảnh để kiểm tra hiệu ứng phóng to `1.12x`, lớp phủ gradient tên địa danh cũng như bố cục đáp ứng trên màn hình nhỏ.
 - **Bài 24:** Mở `ex24/index.html` trên trình duyệt để kiểm tra bố cục 3 gói giá, độ nổi bật của gói `Pro` ở giữa, độ thẳng hàng của các nút ở đáy thẻ và thử thu nhỏ cửa sổ xuống dưới `768px` để xem chế độ 1 cột.
+-  **Bài 25:** Chạy `ex25/index.html` qua Live Server để kiểm tra giao diện responsive với Bootstrap `6.0.0-alpha.2`, thử mở/đóng menu dạng `<dialog class="drawer drawer-end">` và bấm nút **Xem thêm** ở từng địa danh để kiểm tra dòng thông báo cập nhật.
+- **Bài 26:** Chạy `ex26/index.html` qua Live Server, điền thông tin biểu mẫu đăng ký CLB và bấm **Đăng ký ngay** để kiểm tra thông báo xác nhận trong `#ketQua`, sau đó bấm **Nhập lại** để kiểm tra form reset và ẩn lại hộp kết quả.
