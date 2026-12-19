@@ -99,6 +99,11 @@ Kho lưu trữ bài thực hành môn học **CSE122 — Phát triển Web**.
 * Sử dụng **Bootstrap `6.0.0-alpha.2`** qua CDN (nạp CSS trước `css/style.css`; nạp bundle JS dạng `type="module"` trước `js/script.js`).
 * Biểu mẫu đăng ký CLB trong card với lưới 6 hàng (`row g-5`, `md:col-6`, `d-flex flex-wrap gap-7`), các lớp đặc tả theo đề và không dùng ảnh ngoài trong `ex26/`.
 * Kiểm tra dữ liệu bằng `data-bs-validate` và `checkValidity()`, hiển thị kết quả vào `#ketQua` khi hợp lệ, và ẩn lại `#ketQua` khi bấm **Nhập lại**.
+ ## Bài 27 — Danh lam thắng cảnh (`ex27/`)
+Trang giới thiệu địa danh du lịch xây dựng với **Bootstrap `6.0.0-alpha.2`**, gồm:
+- Lưới 3 thẻ địa danh (`.row.g-7`, `sm:col-6 lg:col-4`) với ảnh `.card-img-top` cao `175px`.
+- Khối FAQ dạng `<details>` (`name="ac"`) tự đóng/mở.
+- Hộp thoại `<dialog id="md">` cập nhật tiêu đề và nội dung theo sự kiện `show.bs.dialog`.
 
 ### Hướng dẫn chạy & kiểm tra
 1. Mở thư mục dự án trong trình soạn thảo mã nguồn (như VS Code).
@@ -129,6 +134,7 @@ Kho lưu trữ bài thực hành môn học **CSE122 — Phát triển Web**.
 ### Bài 24
 ![Giao diện Bài 24](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex24/images/demo-ex24.png)
 ![Giao diện Bài 26 – Form đăng ký CLB Lập trình Web](assets/ex26-demo.png)
+![Giao diện Bài 27](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex27/images/ex27-demo.png)
 
 
 ## Cài đặt và sử dụng
@@ -148,3 +154,4 @@ git clone [https://github.com/tranthiquynh2k6-glitch/cse122-2551261076.git](http
 - **Bài 24:** Mở `ex24/index.html` trên trình duyệt để kiểm tra bố cục 3 gói giá, độ nổi bật của gói `Pro` ở giữa, độ thẳng hàng của các nút ở đáy thẻ và thử thu nhỏ cửa sổ xuống dưới `768px` để xem chế độ 1 cột.
 -  **Bài 25:** Chạy `ex25/index.html` qua Live Server để kiểm tra giao diện responsive với Bootstrap `6.0.0-alpha.2`, thử mở/đóng menu dạng `<dialog class="drawer drawer-end">` và bấm nút **Xem thêm** ở từng địa danh để kiểm tra dòng thông báo cập nhật.
 - **Bài 26:** Chạy `ex26/index.html` qua Live Server, điền thông tin biểu mẫu đăng ký CLB và bấm **Đăng ký ngay** để kiểm tra thông báo xác nhận trong `#ketQua`, sau đó bấm **Nhập lại** để kiểm tra form reset và ẩn lại hộp kết quả.
+- **Bài 27:** Chạy `ex27/index.html` qua Live Server để kiểm tra lưới 3 thẻ địa danh (`.row.g-7`), bấm **Chi tiết** để kiểm tra hộp thoại `<dialog id="md">` cập nhật tiêu đề/nội dung theo `show.bs.dialog`, và chuyển qua lại giữa 2 mục `<details name="ac">` trong khối `#ac`.
