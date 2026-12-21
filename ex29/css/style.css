@@ -1,0 +1,7 @@
+:root {
+  --ex29-card-max: 960px;
+}
+
+.ex29-wrapper {
+  max-width: var(--ex29-card-max);
+}
