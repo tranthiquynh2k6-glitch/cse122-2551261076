@@ -110,6 +110,11 @@ Kho lưu trữ bài thực hành môn học **CSE122 — Phát triển Web**.
 - **Tệp chính:** `ex28/index.html`, `ex28/css/style.css`
 - **Tài nguyên hình ảnh:** `ex28/images/` (`1-vinh-ha-long.jpg`, `2-son-doong.jpg`, `3-thac-ban-gioc.jpg`, `ex28-demo.png`)
 - **Nội dung chính:** Trình chiếu ảnh `#trinh` (Carousel) kết hợp thanh chuyển đổi 3 tab (`#t1`, `#t2`, `#t3`) bằng Nav Pills và Tab Content theo đặc tả Bootstrap `6.0.0-alpha.2`.
+- ### Bài 29: Bảng dữ liệu sinh viên & Phân trang
+- **Thư mục bài làm:** `ex29/`
+- **Tệp chính:** `ex29/index.html`, `ex29/css/style.css`
+- **Tài nguyên hình ảnh:** `ex29/images/ex29-demo.png` (đề không yêu cầu ảnh ngoài)
+- **Nội dung chính:** Bảng kết quả học tập đáp ứng (`.table-responsive`, `thead[data-bs-theme="dark"]`), huy hiệu trạng thái (`.badge.theme-success`, `.badge.theme-warning`, `.badge-lg.theme-primary`) và phân trang tương tác đầy đủ `Trước / 1 / 2 / 3 / Sau` theo Bootstrap `6.0.0-alpha.2`.
 
 ### Hướng dẫn chạy & kiểm tra
 1. Mở thư mục dự án trong trình soạn thảo mã nguồn (như VS Code).
@@ -139,10 +144,14 @@ Kho lưu trữ bài thực hành môn học **CSE122 — Phát triển Web**.
 ![Giao diện Bài 23](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex23/images/demo-ex23.png)
 ### Bài 24
 ![Giao diện Bài 24](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex24/images/demo-ex24.png)
+### Bài 26
 ![Giao diện Bài 26 – Form đăng ký CLB Lập trình Web](assets/ex26-demo.png)
+### Bài 27
 ![Giao diện Bài 27](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex27/images/ex27-demo.png)
 ### Bài 28
 ![Giao diện Bài 28](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex28/images/ex28-demo.png)
+### Bài 29
+[Giao diện Bài 29](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex29/images/ex29-demo.png)
 
 
 ## Cài đặt và sử dụng
@@ -167,3 +176,7 @@ git clone [https://github.com/tranthiquynh2k6-glitch/cse122-2551261076.git](http
 - **Mô tả:** Trang giới thiệu hành trình du lịch với Bootstrap `6.0.0-alpha.2` (Carousel `#trinh` + Nav Pills `#t1`, `#t2`, `#t3`).
 - **Cài đặt:** Đặt `ex28/index.html`, `ex28/css/style.css` và 4 ảnh trong `ex28/images/` (`1-vinh-ha-long.jpg`, `2-son-doong.jpg`, `3-thac-ban-gioc.jpg`, `ex28-demo.png`).
 - **Tác giả – Liên hệ:** Trần Thị Quỳnh (MSSV: 2551261076) — GitHub: `tranthiquynh2k6-glitch`.
+-**Bài 29:** Chạy `ex29/index.html` qua Live Server, kiểm tra huy hiệu trạng thái, bấm `Trước / 1 / 2 / 3 / Sau` và thu hẹp khung xuống `375px` để kiểm tra thanh cuộn ngang của bảng.
+- **Mô tả:** Bảng kết quả học tập đáp ứng (`.table-responsive`, `thead[data-bs-theme="dark"]`), huy hiệu trạng thái và phân trang với Bootstrap `6.0.0-alpha.2`.
+- **Cài đặt:** Đặt `ex29/index.html`, `ex29/css/style.css` (và `ex29/images/ex29-demo.png` nếu có dùng ảnh demo).
+- **Tác giả – Liên hệ:** Trần Thị Quỳnh (MSSV: 2551261076) – GitHub: `tranthiquynh2k6-glitch`.
