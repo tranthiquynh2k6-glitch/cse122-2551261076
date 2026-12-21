@@ -1,0 +1,22 @@
+:root {
+  --ex28-container-max: 900px;
+  --ex28-slide-height: 360px;
+  --ex28-slide-height-mobile: 240px;
+}
+
+.container {
+  max-width: var(--ex28-container-max);
+}
+
+.carousel-item img {
+  width: 100%;
+  height: var(--ex28-slide-height);
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 575.98px) {
+  .carousel-item img {
+    height: var(--ex28-slide-height-mobile);
+  }
+}
