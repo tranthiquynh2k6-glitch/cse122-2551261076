@@ -173,10 +173,8 @@ git clone [https://github.com/tranthiquynh2k6-glitch/cse122-2551261076.git](http
 - **Bài 26:** Chạy `ex26/index.html` qua Live Server, điền thông tin biểu mẫu đăng ký CLB và bấm **Đăng ký ngay** để kiểm tra thông báo xác nhận trong `#ketQua`, sau đó bấm **Nhập lại** để kiểm tra form reset và ẩn lại hộp kết quả.
 - **Bài 27:** Chạy `ex27/index.html` qua Live Server để kiểm tra lưới 3 thẻ địa danh (`.row.g-7`), bấm **Chi tiết** để kiểm tra hộp thoại `<dialog id="md">` cập nhật tiêu đề/nội dung theo `show.bs.dialog`, và chuyển qua lại giữa 2 mục `<details name="ac">` trong khối `#ac`.
 - **Bài 28:** Chạy `ex28/index.html` qua Live Server để kiểm tra trình chiếu ảnh `#trinh`, các nút điều hướng/chỉ báo slide và chuyển đổi 3 tab (`#t1`, `#t2`, `#t3`).
-- **Mô tả:** Trang giới thiệu hành trình du lịch với Bootstrap `6.0.0-alpha.2` (Carousel `#trinh` + Nav Pills `#t1`, `#t2`, `#t3`).
-- **Cài đặt:** Đặt `ex28/index.html`, `ex28/css/style.css` và 4 ảnh trong `ex28/images/` (`1-vinh-ha-long.jpg`, `2-son-doong.jpg`, `3-thac-ban-gioc.jpg`, `ex28-demo.png`).
-- **Tác giả – Liên hệ:** Trần Thị Quỳnh (MSSV: 2551261076) — GitHub: `tranthiquynh2k6-glitch`.
+
 -**Bài 29:** Chạy `ex29/index.html` qua Live Server, kiểm tra huy hiệu trạng thái, bấm `Trước / 1 / 2 / 3 / Sau` và thu hẹp khung xuống `375px` để kiểm tra thanh cuộn ngang của bảng.
-- **Mô tả:** Trang giao diện **Bảng kết quả học tập** xây dựng bằng Bootstrap `6.0.0-alpha.2` (CSS và JS dạng ES module), gồm thẻ chính có tiêu đề và huy hiệu học kỳ, bảng 5 sinh viên đáp ứng (`.table-responsive`, `thead[data-bs-theme="dark"]`, huy hiệu trạng thái) cùng thanh phân trang `Trước / 1 / 2 / 3 / Sau` hỗ trợ chuyển trang và điều hướng bàn phím.
-- **Cài đặt:** Đặt `ex29/index.html`, `ex29/css/style.css` (và `ex29/images/ex29-demo.png` nếu có dùng ảnh demo).
+
 - **Tác giả – Liên hệ:** Trần Thị Quỳnh (MSSV: 2551261076) — GitHub: `tranthiquynh2k6-glitch`.
+
