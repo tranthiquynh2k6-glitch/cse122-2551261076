@@ -177,6 +177,6 @@ git clone [https://github.com/tranthiquynh2k6-glitch/cse122-2551261076.git](http
 - **Cài đặt:** Đặt `ex28/index.html`, `ex28/css/style.css` và 4 ảnh trong `ex28/images/` (`1-vinh-ha-long.jpg`, `2-son-doong.jpg`, `3-thac-ban-gioc.jpg`, `ex28-demo.png`).
 - **Tác giả – Liên hệ:** Trần Thị Quỳnh (MSSV: 2551261076) — GitHub: `tranthiquynh2k6-glitch`.
 -**Bài 29:** Chạy `ex29/index.html` qua Live Server, kiểm tra huy hiệu trạng thái, bấm `Trước / 1 / 2 / 3 / Sau` và thu hẹp khung xuống `375px` để kiểm tra thanh cuộn ngang của bảng.
-- **Mô tả:** Bảng kết quả học tập đáp ứng (`.table-responsive`, `thead[data-bs-theme="dark"]`), huy hiệu trạng thái và phân trang với Bootstrap `6.0.0-alpha.2`.
+- **Mô tả:** Trang giao diện **Bảng kết quả học tập** xây dựng bằng Bootstrap `6.0.0-alpha.2` (CSS và JS dạng ES module), gồm thẻ chính có tiêu đề và huy hiệu học kỳ, bảng 5 sinh viên đáp ứng (`.table-responsive`, `thead[data-bs-theme="dark"]`, huy hiệu trạng thái) cùng thanh phân trang `Trước / 1 / 2 / 3 / Sau` hỗ trợ chuyển trang và điều hướng bàn phím.
 - **Cài đặt:** Đặt `ex29/index.html`, `ex29/css/style.css` (và `ex29/images/ex29-demo.png` nếu có dùng ảnh demo).
-- **Tác giả – Liên hệ:** Trần Thị Quỳnh (MSSV: 2551261076) – GitHub: `tranthiquynh2k6-glitch`.
+- **Tác giả – Liên hệ:** Trần Thị Quỳnh (MSSV: 2551261076) — GitHub: `tranthiquynh2k6-glitch`.
