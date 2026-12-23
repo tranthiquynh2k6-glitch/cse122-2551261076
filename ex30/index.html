@@ -13,26 +13,26 @@
     <div class="row g-0 min-vh-100">
       <aside class="sidebar bg-inverse fg-white p-5" aria-label="Thanh điều hướng quản trị">
         <h5 class="fw-bold border-bottom pb-3">CSE.TLU Admin</h5>
-        <ul class="nav flex-column gap-1 mt-5">
+        <ul class="nav flex-column gap-1 mt-5" id="ex30-nav">
           <li class="nav-item">
-            <a class="nav-link w-100 justify-content-start active bg-primary fg-white rounded" href="#" aria-current="page">Tổng quan</a>
+            <a class="nav-link w-100 justify-content-start active bg-primary fg-white rounded" href="#overview" data-section="overview" aria-current="page">Tổng quan</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link w-100 justify-content-start fg-white fg-opacity-50" href="#">Sinh viên</a>
+            <a class="nav-link w-100 justify-content-start fg-white fg-opacity-50" href="#students" data-section="students">Sinh viên</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link w-100 justify-content-start fg-white fg-opacity-50" href="#">Bài tập</a>
+            <a class="nav-link w-100 justify-content-start fg-white fg-opacity-50" href="#assignments" data-section="assignments">Bài tập</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link w-100 justify-content-start fg-white fg-opacity-50" href="#">Báo cáo</a>
+            <a class="nav-link w-100 justify-content-start fg-white fg-opacity-50" href="#reports" data-section="reports">Báo cáo</a>
           </li>
         </ul>
       </aside>
 
       <main class="col p-7">
         <div class="ex30-header d-flex justify-content-between align-items-center mb-7">
-          <h3 class="fw-bold mb-0">Bảng điều khiển học phần Web</h3>
-          <button type="button" class="btn btn-solid theme-primary btn-sm">+ Thêm bài tập</button>
+          <h3 class="fw-bold mb-0" id="ex30-title">Bảng điều khiển học phần Web</h3>
+          <button type="button" class="btn btn-solid theme-primary btn-sm" id="btn-add-assignment">+ Thêm bài tập</button>
         </div>
 
         <section class="row g-5 mb-7" aria-label="Thống kê tổng quan">
@@ -87,7 +87,7 @@
 
         <section class="card shadow-sm border-0" aria-label="Tiến độ theo chương">
           <div class="card-header bg-white fw-bold">Tiến độ theo chương</div>
-          <ul class="list-group list-group-flush">
+          <ul class="list-group list-group-flush" id="chapter-list">
             <li class="list-group-item d-flex justify-content-between align-items-center">
               <span>Chương 1: HTML5 Cơ bản</span>
               <span class="badge theme-success">Hoàn thành 100%</span>
@@ -110,6 +110,29 @@
     </div>
   </div>
 
+  <dialog id="add-assignment-dialog" class="ex30-dialog shadow" aria-labelledby="dialog-title">
+    <form method="dialog" id="add-assignment-form">
+      <h5 class="fw-bold mb-3" id="dialog-title">Thêm bài tập mới</h5>
+      <div class="mb-3">
+        <label for="assignment-name" class="form-label small fw-semibold">Tên bài tập</label>
+        <input type="text" id="assignment-name" class="form-control" placeholder="Ví dụ: Bài 31 - Grid Layout" required>
+      </div>
+      <div class="mb-3">
+        <label for="assignment-chapter" class="form-label small fw-semibold">Chương</label>
+        <select id="assignment-chapter" class="form-select">
+          <option value="Chương 4: Bootstrap 6" selected>Chương 4: Bootstrap 6</option>
+          <option value="Chương 3: CSS3 Hiện đại">Chương 3: CSS3 Hiện đại</option>
+          <option value="Chương 2: JavaScript DOM">Chương 2: JavaScript DOM</option>
+        </select>
+      </div>
+      <div class="d-flex justify-content-end gap-2">
+        <button type="button" class="btn btn-secondary btn-sm" id="cancel-assignment">Hủy</button>
+        <button type="submit" class="btn btn-solid theme-primary btn-sm">Lưu</button>
+      </div>
+    </form>
+  </dialog>
+
   <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module" src="js/script.js"></script>
 </body>
 </html>
