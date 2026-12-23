@@ -159,8 +159,8 @@ Kho lưu trữ bài thực hành môn học **CSE122 — Phát triển Web**.
 ![Giao diện Bài 28](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex28/images/ex28-demo.png)
 ### Bài 29
 ![Giao diện Bài 29](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex29/images/ex29-demo.png)
+### Bài 30
 ![Giao diện Bài 30](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex30/images/ex30-demo.png)
-
 
 ## Cài đặt và sử dụng
 
