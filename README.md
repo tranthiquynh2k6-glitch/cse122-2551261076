@@ -183,6 +183,7 @@ git clone [https://github.com/tranthiquynh2k6-glitch/cse122-2551261076.git](http
 - **Bài 28:** Chạy `ex28/index.html` qua Live Server để kiểm tra trình chiếu ảnh `#trinh`, các nút điều hướng/chỉ báo slide và chuyển đổi 3 tab (`#t1`, `#t2`, `#t3`).
 
 -**Bài 29:** Chạy `ex29/index.html` qua Live Server, kiểm tra huy hiệu trạng thái, bấm `Trước / 1 / 2 / 3 / Sau` và thu hẹp khung xuống `375px` để kiểm tra thanh cuộn ngang của bảng.
+-
 -**Bài 30:** Chạy `ex30/index.html` qua Live Server, kiểm tra 4 thẻ KPI (thanh tiến độ `6px`), bấm chuyển các mục trên sidebar (`Tổng quan` / `Sinh viên` / `Bài tập` / `Báo cáo`), mở hộp thoại `+ Thêm bài tập` để thêm mục mới và thu hẹp khung xuống `375px` để kiểm tra bố cục responsive của `.sidebar`.
 
 - **Tác giả – Liên hệ:** Trần Thị Quỳnh (MSSV: 2551261076) — GitHub: `tranthiquynh2k6-glitch`.
