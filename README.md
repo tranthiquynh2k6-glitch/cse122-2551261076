@@ -115,6 +115,13 @@ Kho lưu trữ bài thực hành môn học **CSE122 — Phát triển Web**.
 - **Tệp chính:** `ex29/index.html`, `ex29/css/style.css`
 - **Tài nguyên hình ảnh:** `ex29/images/ex29-demo.png` (đề không yêu cầu ảnh ngoài)
 - **Nội dung chính:** Bảng kết quả học tập đáp ứng (`.table-responsive`, `thead[data-bs-theme="dark"]`), huy hiệu trạng thái (`.badge.theme-success`, `.badge.theme-warning`, `.badge-lg.theme-primary`) và phân trang tương tác đầy đủ `Trước / 1 / 2 / 3 / Sau` theo Bootstrap `6.0.0-alpha.2`.
+- ### Bài 30: Bảng điều khiển quản trị Admin Dashboard
+- **Thư mục bài làm:** `ex30/`
+- **Tệp chính:** `ex30/index.html`, `ex30/css/style.css`, `ex30/js/script.js`
+- **Tài nguyên hình ảnh:** `ex30/images/ex30-demo.png`
+- **Nội dung chính:** Bảng điều khiển quản trị (`.sidebar` rộng `230px`, 4 thẻ KPI với `.progress` cao `6px`, danh sách tiến độ theo chương), chuyển tab điều hướng và hộp thoại `<dialog>` thêm bài tập bằng Bootstrap `6.0.0-alpha.2`.
+
+
 
 ### Hướng dẫn chạy & kiểm tra
 1. Mở thư mục dự án trong trình soạn thảo mã nguồn (như VS Code).
@@ -152,6 +159,7 @@ Kho lưu trữ bài thực hành môn học **CSE122 — Phát triển Web**.
 ![Giao diện Bài 28](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex28/images/ex28-demo.png)
 ### Bài 29
 ![Giao diện Bài 29](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex29/images/ex29-demo.png)
+![Giao diện Bài 30](https://raw.githubusercontent.com/tranthiquynh2k6-glitch/cse122-2551261076/main/ex30/images/ex30-demo.png)
 
 
 ## Cài đặt và sử dụng
@@ -175,6 +183,7 @@ git clone [https://github.com/tranthiquynh2k6-glitch/cse122-2551261076.git](http
 - **Bài 28:** Chạy `ex28/index.html` qua Live Server để kiểm tra trình chiếu ảnh `#trinh`, các nút điều hướng/chỉ báo slide và chuyển đổi 3 tab (`#t1`, `#t2`, `#t3`).
 
 -**Bài 29:** Chạy `ex29/index.html` qua Live Server, kiểm tra huy hiệu trạng thái, bấm `Trước / 1 / 2 / 3 / Sau` và thu hẹp khung xuống `375px` để kiểm tra thanh cuộn ngang của bảng.
+-**Bài 30:** Chạy `ex30/index.html` qua Live Server, kiểm tra 4 thẻ KPI (thanh tiến độ `6px`), bấm chuyển các mục trên sidebar (`Tổng quan` / `Sinh viên` / `Bài tập` / `Báo cáo`), mở hộp thoại `+ Thêm bài tập` để thêm mục mới và thu hẹp khung xuống `375px` để kiểm tra bố cục responsive của `.sidebar`.
 
 - **Tác giả – Liên hệ:** Trần Thị Quỳnh (MSSV: 2551261076) — GitHub: `tranthiquynh2k6-glitch`.
 
